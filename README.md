@@ -2,7 +2,7 @@
 
 Projeto de demonstração de uma aplicação web com **Django 5.1**, **Tailwind CSS** e **Docker Compose**, desenvolvido como exercício para a aula de Programação Web.
 
-![Preview](./imagens/Olá, Django + Tailwind!.png)
+![Preview](./imagens/imagen.png)
 
 ---
 
