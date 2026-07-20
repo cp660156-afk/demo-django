@@ -5,13 +5,13 @@ Com esta parte, o ciclo CRUD do projeto fica completo: o visitante agora pode **
 ## Capturas de tela
 
 ### Create — criar uma mensagem
-![Criar mensagem](imagem-criar.png)
+![Criar mensagem](./imagens/imagen10.png)
 
 ### Read — ler / listar as mensagens
-![Listar mensagens](imagem-read.png)
+![Listar mensagens](./imagens/imagen11.png)
 
 ### Update — atualizar uma mensagem
-![Atualizar mensagem](imagem-atualizar.png)
+![Atualizar mensagem](./imagens/imagen12.png)
 
 ### Delete — remover uma mensagem
-![Remover mensagem](imagem-eliminar.png)
+![Remover mensagem](./imagens/imagen13.png)
